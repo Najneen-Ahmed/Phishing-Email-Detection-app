@@ -1,0 +1,7 @@
+MODEL METRICS: {'accuracy': 0.833, 'precision': 1.0, 'recall': 0.667, 'f1_score': 0.8, 'confusion_matrix': [[3, 0], [1, 2]], 'test_size': 6}
+
+INPUT: Urgent verification required security@example-login.com Your account is suspended. Verify your password immediately at http://secure-login-alert.com
+OUTPUT: {'subject': 'Urgent verification required', 'sender': 'security@example-login.com', 'prediction': 'Phishing', 'phishing_probability': 0.5963, 'risk_score': 56.74, 'risk_level': 'High', 'recommended_action': 'Do not click links or provide credentials. Escalate to IT/security review.', 'indicators': ['Urgent or pressure-based language detected', 'Credential/account request detected', '1 URL(s) detected'], 'matched_keywords': ['account', 'immediately', 'login', 'password', 'security', 'suspended', 'urgent', 'verify'], 'latency_ms': 3.13}
+
+INPUT: Team meeting reminder manager@company.com Reminder that our weekly project meeting is tomorrow at 3 PM.
+OUTPUT: {'subject': 'Team meeting reminder', 'sender': 'manager@company.com', 'prediction': 'Legitimate', 'phishing_probability': 0.3939, 'risk_score': 27.57, 'risk_level': 'Low', 'recommended_action': 'Likely safe, but continue applying normal email security awareness.', 'indicators': [], 'matched_keywords': [], 'latency_ms': 2.79}
